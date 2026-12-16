@@ -14,4 +14,4 @@ OMEGA seal and Merkle root.
 - `e449q-reviewer-kit-sweep` — the kits applied to the audit arc.
 
 **This is record-level reproduction by the same team, not an external review.**
-External attestations of these kits: **0**. Elsewhere in CAIN-42, [Darla Brown](https://zenodo.org/records/25246277) has signed and published an external reproduction of the frozen KSR-81R engine (run output not public yet).
+These kits have not been attested separately. External verification of CAIN-42 so far: [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) (signed, paid offline review of 100 public repositories) and [Darla Brown](https://zenodo.org/records/25246277) (signed reproduction of the frozen KSR-81R engine; raw output not public yet).
